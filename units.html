@@ -1,0 +1,446 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Management System</title>
+
+    <link rel="stylesheet" href="css/bootstrap.css">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <script src="js/bootstrap.js"></script>
+
+    <style>
+
+        /* NAVBAR STYLING - ORIGINAL */
+
+        .navbar {
+            background-color: #14532d;
+        }
+
+        .navbar-brand {
+            font-size: 25px;
+            font-weight: bold;
+            color: #ffc107 !important;
+        }
+
+        .nav-link {
+            color: white !important;
+            margin: 5px;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover {
+            color: #ffc107 !important;
+            background: #17477e;
+            border-radius: 5px;
+        }
+
+
+        /* GENERAL PAGE DESIGN */
+
+        body {
+            background-color: #f4f7f5;
+            font-family: Arial, sans-serif;
+        }
+
+        /* PAGE HEADER */
+
+        .page-header {
+            background: linear-gradient(120deg, #17477e, #1987);
+            color: white;
+            padding: 45px 20px;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .page-header h2 {
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        .page-header p {
+            font-size: 17px;
+            margin-top: 10px;
+        }
+
+        /* DEPARTMENT CARDS */
+
+        .department-card {
+            background-color: white;
+            border-radius: 12px;
+            padding: 25px;
+            height: 100%;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: 0.3s;
+            border-top: 5px solid plum;
+        }
+
+        .department-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+        }
+
+        .department-icon {
+            font-size: 45px;
+            color: olivedrab;
+            margin-bottom: 15px;
+        }
+
+        .department-card h4 {
+            color: #14532d;
+            font-weight: bold;
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        .department-card ol {
+            padding-left: 25px;
+            margin-top: 20px;
+            text-align: left;
+        }
+
+        .department-card ol li {
+            padding: 10px 5px;
+            border-bottom: 1px solid #eeeeee;
+            color: #444;
+        }
+
+        .department-card ol li::marker {
+            color: #198754;
+            font-weight: bold;
+        }
+
+        .unit-count {
+            background-color: #e8f5e9;
+            color: #14532d;
+            padding: 7px 15px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        /* INFORMATION SECTION */
+
+        .info-section {
+            background-color: #e8f5e9;
+            padding: 30px;
+            border-radius: 12px;
+            margin-top: 40px;
+            text-align: center;
+        }
+
+        .info-section h4 {
+            color: #14532d;
+            font-weight: bold;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background-color: #14532d;
+            color: white;
+            padding: 25px;
+            margin-top: 50px;
+        }
+
+        footer p {
+            color: white;
+        }
+
+        /* RESPONSIVENESS */
+
+        @media(max-width: 768px) {
+
+            .page-header h2 {
+                font-size: 24px;
+            }
+
+            .department-card {
+                margin-bottom: 15px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+
+    <div class="container-fluid">
+
+        <!-- Logo -->
+        <a class="navbar-brand" href="home.html">
+            🎓 Student Management System.
+        </a>
+
+        <!-- Mobile Toggle Button -->
+        <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navigation Links -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="home.html">
+                        <i class="bi bi-house"></i> Home
+                    </a>
+                </li>
+                 <li class="nav-item">
+                    <a class="nav-link" href="registration.html">
+                        <i class="bi bi-book-half"></i> Register
+                    </a>
+                </li><li class="nav-item">
+                    <a class="nav-link" href="signin.html">
+                        <i class="bi bi-check-circle"></i> Signin
+                    </a>
+                </li>
+               
+
+                <li class="nav-item">
+                    <a class="nav-link" href="profile.html">
+                        <i class="bi bi-person"></i> Profile
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="units.html">
+                        <i class="bi bi-book"></i> Units
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="record.html">
+                        <i class="bi bi-clipboard-data"></i> Records
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="results.html">
+                        <i class="bi bi-mortarboard"></i> Results
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="fess.html">
+                        <i class="bi bi-wallet"></i> Fees
+                    </a>
+                </li>
+
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">
+                        <i class="bi bi-telephone"></i> Contact Us
+                    </a>
+                </li>
+
+                              
+            </ul>
+
+        </div>
+    </div>
+</nav>
+
+
+<!-- PAGE HEADER -->
+
+<div class="page-header">
+
+    <h2>
+        <i class="bi bi-book-half"></i>
+        LIST OF ACADEMIC UNITS
+    </h2>
+
+    <p>
+        Explore academic departments and their available units.
+    </p>
+
+</div>
+
+
+<!-- DEPARTMENTS -->
+
+<div class="container">
+
+    <div class="row g-4">
+
+        <!-- INFORMATION TECHNOLOGY -->
+
+        <div class="col-md-6 col-lg-3">
+
+            <div class="department-card text-center">
+
+                <i class="bi bi-laptop department-icon"></i>
+
+                <h4>Information Technology</h4>
+
+                <span class="unit-count">6 Units</span>
+
+                <ol type="i">
+
+                    <li>Foundation of Accounting</li>
+                    <li>Basic Maths</li>
+                    <li>Database</li>
+                    <li>Web Programming</li>
+                    <li>Programming and Problem Solving</li>
+                    <li>Calculus</li>
+
+                </ol>
+
+            </div>
+
+        </div>
+
+
+        <!-- ENGINEERING -->
+
+        <div class="col-md-6 col-lg-3">
+
+            <div class="department-card text-center">
+
+                <i class="bi bi-gear-wide-connected department-icon"></i>
+
+                <h4>Engineering</h4>
+
+                <span class="unit-count">7 Units</span>
+
+                <ol type="i">
+
+                    <li>Circuit Theory</li>
+                    <li>Electronics</li>
+                    <li>Digital Logics</li>
+                    <li>Electrical Machine</li>
+                    <li>Power System</li>
+                    <li>Control Systems</li>
+                    <li>Signals</li>
+
+                </ol>
+
+            </div>
+
+        </div>
+
+
+        <!-- COMPUTER SCIENCE -->
+
+        <div class="col-md-6 col-lg-3">
+
+            <div class="department-card text-center">
+
+                <i class="bi bi-code-slash department-icon"></i>
+
+                <h4>Computer Science</h4>
+
+                <span class="unit-count">6 Units</span>
+
+                <ol type="i">
+
+                    <li>Foundations of Accounting</li>
+                    <li>Web Programming</li>
+                    <li>Programming and Problem Solving</li>
+                    <li>Database</li>
+                    <li>Calculus</li>
+                    <li>Database</li>
+
+                </ol>
+
+            </div>
+
+        </div>
+
+
+        <!-- EDUCATION SCIENCE -->
+
+        <div class="col-md-6 col-lg-3">
+
+            <div class="department-card text-center">
+
+                <i class="bi bi-mortarboard-fill department-icon"></i>
+
+                <h4>Education Science</h4>
+
+                <span class="unit-count">6 Units</span>
+
+                <ol type="i">
+
+                    <li>Classical Physics</li>
+                    <li>Algebra 1</li>
+                    <li>Practical Physics</li>
+                    <li>Real Analysis</li>
+                    <li>Research Methods</li>
+                    <li>Modern Physics</li>
+
+                </ol>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- INFORMATION SECTION -->
+
+    <div class="info-section">
+
+        <i class="bi bi-info-circle-fill text-success fs-1"></i>
+
+        <h4 class="mt-3">Academic Information</h4>
+
+        <p>
+            Students can use this page to identify the academic
+            units offered in different departments.
+        </p>
+
+        <p>
+            For more information, contact the academic administration.
+        </p>
+
+        <a href="contact.html" class="btn btn-success">
+            Contact Administration
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- FOOTER -->
+
+<footer class="text-center">
+
+    <h5>
+        🎓 Student Management System
+    </h5>
+
+    <p>
+        Simplifying academic information management.
+    </p>
+
+    <hr>
+
+    <b>
+        &copy;2026 Student Management System.
+        All rights reserved.
+    </b>
+
+</footer>
+
+
+<script src="js/bootstrap.bundle.js"></script>
+
+</body>
+</html>

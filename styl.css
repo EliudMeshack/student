@@ -1,0 +1,115 @@
+
+/* General page styling */
+body {
+    margin: 0;
+    padding: 0;
+    background: #f1f5f9;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation bar */
+.navbar {
+    padding: 15px;
+    background: #082b5c !important;
+}
+
+.navbar-brand {
+    font-size: 25px;
+    font-weight: bold;
+    color: #ffc107 !important;
+}
+
+.nav-link {
+    color: white !important;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #ffc107 !important;
+    background: #17477e;
+    border-radius: 5px;
+}
+
+/* Main heading */
+h1 {
+    text-align: center;
+    color: #082b5c;
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+/* Registration form */
+form {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 35px;
+    background: white;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+}
+
+/* Form labels */
+label {
+    font-weight: bold;
+    color: #082b5c;
+    margin-bottom: 8px;
+}
+
+/* Input fields */
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ced4da;
+    border-radius: 7px;
+    box-sizing: border-box;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* Input focus effect */
+input:focus, select:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 7px rgba(13,110,253,0.3);
+}
+
+/* Submit button */
+button[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    background: #082b5c;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 17px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button[type="submit"]:hover {
+    background: #ffc107;
+    color: #082b5c;
+    cursor: pointer;
+    transform: translateY(-2px);
+}
+
+/* Footer */
+footer {
+    background: #082b5c !important;
+    color: white;
+    padding: 25px;
+}
+
+/* Mobile responsiveness */
+@media(max-width: 600px) {
+    form {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}

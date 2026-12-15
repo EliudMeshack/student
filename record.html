@@ -1,0 +1,391 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+
+    <link rel="stylesheet" href="css/bootstrap.css">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+
+        .navbar {
+            background-color: purple;
+        }
+
+        .navbar-brand {
+            font-size: 25px;
+            font-weight: bold;
+            color: #ffc107 !important;
+        }
+
+        .nav-link {
+            color: white !important;
+            margin: 5px;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover {
+            color: #ffc107 !important;
+            background: #17477e;
+            border-radius: 5px;
+        }
+
+        /* Page Styling */
+
+        body {
+            background-color: #f4f7f6;
+        }
+
+        .record-heading {
+            background: peru;
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .record-container {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+        }
+
+        .table thead {
+            background-color: #14532d;
+            color: white;
+        }
+
+        .table th {
+            padding: 15px;
+        }
+
+        .table td {
+            padding: 13px;
+            vertical-align: middle;
+        }
+
+        .search-box {
+            border-radius: 20px;
+            padding: 10px 15px;
+        }
+
+        .btn-view {
+            background: #198754;
+            color: white;
+        }
+
+        .btn-view:hover {
+            background: #14532d;
+            color: white;
+        }
+
+         footer p {
+            color: white;
+            margin-bottom: 5px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- ORIGINAL NAVBAR - UNCHANGED -->
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+
+    <div class="container-fluid">
+
+        <!-- Logo -->
+        <a class="navbar-brand" href="home.html">
+            🎓 Student Management System.
+        </a>
+
+        <!-- Mobile Toggle Button -->
+        <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navigation Links -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="home.html">
+                        <i class="bi bi-house"></i> Home
+                    </a>
+                </li>
+                 <li class="nav-item">
+                    <a class="nav-link" href="registration.html">
+                        <i class="bi bi-book-half"></i> Register
+                    </a>
+                </li><li class="nav-item">
+                    <a class="nav-link" href="signin.html">
+                        <i class="bi bi-check-circle"></i> Signin
+                    </a>
+                </li>
+
+
+                <li class="nav-item">
+                    <a class="nav-link" href="profile.html">
+                        <i class="bi bi-person"></i> Profile
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="units.html">
+                        <i class="bi bi-book"></i> Units
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="record.html">
+                        <i class="bi bi-clipboard-data"></i> Records
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="results.html">
+                        <i class="bi bi-mortarboard"></i> Results
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="fess.html">
+                        <i class="bi bi-wallet"></i> Fees
+                    </a>
+                </li>
+
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">
+                        <i class="bi bi-telephone"></i> Contact Us
+                    </a>
+                </li>
+
+
+
+                
+
+            </ul>
+
+        </div>
+    </div>
+</nav>
+
+
+<!-- STUDENT RECORDS CONTENT -->
+
+<div class="container mt-5 mb-5">
+
+    <!-- Heading -->
+
+    <div class="record-heading mb-4">
+
+        <h2>
+            <i class="bi bi-people-fill"></i>
+            STUDENT RECORDS
+        </h2>
+
+        <p class="mb-0">
+            Welcome to the Student Management Records Section.
+            View and manage student information.
+        </p>
+
+    </div>
+
+
+    <!-- Records Section -->
+
+    <div class="record-container">
+
+        <div class="row align-items-center mb-4">
+
+            <div class="col-md-6">
+
+                <h4 class="text-success">
+                    <i class="bi bi-person-lines-fill"></i>
+                    Registered Students
+                </h4>
+
+                <p class="text-muted">
+                    Below is the list of registered students.
+                </p>
+
+            </div>
+
+            <div class="col-md-6">
+
+                <input type="text" id="searchStudent"
+                class="form-control search-box"
+                placeholder="Search student by name, admission number or course...">
+
+            </div>
+
+        </div>
+
+
+        <!-- Table -->
+
+        <div class="table-responsive">
+
+            <table class="table table-bordered table-striped table-hover text-center">
+
+                <thead>
+
+                    <tr>
+                        <th>Admission Number</th>
+                        <th>Student Name</th>
+                        <th>Gender</th>
+                        <th>Course</th>
+                        <th>Year</th>
+                        <th>Action</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="studentTable">
+
+                    <tr>
+                        <td>G127/1418/2026</td>
+                        <td>Virginia Kwamboka</td>
+                        <td>
+                            <span class="badge bg-danger">Female</span>
+                        </td>
+                        <td>Information Technology</td>
+                        <td>Year 1</td>
+                        <td>
+                            <a href="profile.html"
+                            class="btn btn-sm btn-view">
+                                <i class="bi bi-eye"></i> View
+                            </a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>G126/3839/2025</td>
+                        <td>Prince Divan</td>
+                        <td>
+                            <span class="badge bg-primary">Male</span>
+                        </td>
+                        <td>Computer Science</td>
+                        <td>Year 2</td>
+                        <td>
+                            <a href="profile.html"
+                            class="btn btn-sm btn-view">
+                                <i class="bi bi-eye"></i> View
+                            </a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>H134/3836/2026</td>
+                        <td>Collins Omwoyo</td>
+                        <td>
+                            <span class="badge bg-primary">Male</span>
+                        </td>
+                        <td>Education Science</td>
+                        <td>Year 1</td>
+                        <td>
+                            <a href="profile.html"
+                            class="btn btn-sm btn-view">
+                                <i class="bi bi-eye"></i> View
+                            </a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>E324/2827/2024</td>
+                        <td>Hyline Moindi</td>
+                        <td>
+                            <span class="badge bg-danger">Female</span>
+                        </td>
+                        <td>Criminology</td>
+                        <td>Year 3</td>
+                        <td>
+                            <a href="profile.html"
+                            class="btn btn-sm btn-view">
+                                <i class="bi bi-eye"></i> View
+                            </a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>G126/3039/2023</td>
+                        <td>Mary Kwamboka</td>
+                        <td>
+                            <span class="badge bg-danger">Female</span>
+                        </td>
+                        <td>Computer Science</td>
+                        <td>Year 4</td>
+                        <td>
+                            <a href="profile.html"
+                            class="btn btn-sm btn-view">
+                                <i class="bi bi-eye"></i> View
+                            </a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>G127/5098/2025</td>
+                        <td>Christine Moraa</td>
+                        <td>
+                            <span class="badge bg-danger">Female</span>
+                        </td>
+                        <td>Information Technology</td>
+                        <td>Year 2</td>
+                        <td>
+                            <a href="profile.html"
+                            class="btn btn-sm btn-view">
+                                <i class="bi bi-eye"></i> View
+                            </a>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+
+        
+    </div>
+
+</div>
+
+
+<!-- FOOTER -->
+
+<footer class="text-center">
+
+    <h5>
+        🎓 Student Management System
+    </h5>
+
+    <p>
+        Making student information management easier and more efficient.
+    </p>
+
+    <hr class="bg-white">
+
+    <p>
+        &copy; 2026 Student Management System.
+        All rights reserved.
+    </p>
+
+</footer>
+
+
+
+</body>
+</html>

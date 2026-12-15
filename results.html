@@ -1,0 +1,313 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Examination Results</title>
+
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="styles1.css">
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+
+    <style>
+        .navbar {
+            background-color: #14532d;
+        }
+        .navbar-brand {
+            font-size: 25px;
+            font-weight: bold;
+            color: #ffc107 !important;
+        }
+
+        .nav-link {
+            color: white !important;
+            margin: 5px;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover {
+            color: #ffc107 !important;
+            background: #17477e;
+            border-radius: 5px;
+        }
+
+        body {
+            background: orchid;
+        }
+
+        .results-header {
+            background: #14532d;
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        .results-card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+        }
+
+        .table thead {
+            background: #14532d;
+            color: white;
+        }
+
+        .summary-card {
+            border-left: 5px solid #198754;
+        }
+         footer p {
+            color: white;
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+
+    <div class="container-fluid">
+
+        <!-- Logo -->
+        <a class="navbar-brand" href="home.html">
+            🎓 Student Management System.
+        </a>
+
+        <!-- Mobile Toggle Button -->
+        <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navigation Links -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="home.html">
+                        <i class="bi bi-house"></i> Home
+                    </a>
+                </li>
+                 <li class="nav-item">
+                    <a class="nav-link" href="registration.html">
+                        <i class="bi bi-book-half"></i> Register
+                    </a>
+                </li><li class="nav-item">
+                    <a class="nav-link" href="signin.html">
+                        <i class="bi bi-check-circle"></i> Signin
+                    </a>
+                </li>
+               
+
+                <li class="nav-item">
+                    <a class="nav-link" href="profile.html">
+                        <i class="bi bi-person"></i> Profile
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="units.html">
+                        <i class="bi bi-book"></i> Units
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="record.html">
+                        <i class="bi bi-clipboard-data"></i> Records
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="results.html">
+                        <i class="bi bi-mortarboard"></i> Results
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="fess.html">
+                        <i class="bi bi-wallet"></i> Fees
+                    </a>
+                </li>
+
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">
+                        <i class="bi bi-telephone"></i> Contact Us
+                    </a>
+                </li>
+
+                
+
+                
+            </ul>
+
+        </div>
+    </div>
+</nav>
+<div class="container mt-5 mb-5">
+
+    <!-- Heading -->
+    <div class="results-header text-center mb-4">
+        <h2>STUDENT EXAMINATION RESULTS</h2>
+        <p class="mb-0">Academic Performance Report</p>
+    </div>
+
+    <!-- Student Details -->
+    <div class="results-card mb-4">
+
+        <h4 class="mb-3">Student Information</h4>
+
+        <div class="row">
+
+            <div class="col-md-6">
+                <p><strong>Name:</strong> Virginia</p>
+                <p><strong>Registration No:</strong> COM/2024/001</p>
+            </div>
+
+            <div class="col-md-6">
+                <p><strong>Course:</strong> Computer Science</p>
+                <p><strong>Academic Year:</strong> 2026</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Results Table -->
+    <div class="results-card mb-4">
+
+        <h4 class="mb-3">Semester Examination Results</h4>
+
+        <div class="table-responsive">
+
+            <table class="table table-bordered table-hover text-center">
+
+                <thead>
+                    <tr>
+                        <th>Unit Code</th>
+                        <th>Unit Name</th>
+                        <th>Marks (%)</th>
+                        <th>Grade</th>
+                        <th>Remarks</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>CSC101</td>
+                        <td>Introduction to Programming</td>
+                        <td>78</td>
+                        <td>A</td>
+                        <td><span class="badge bg-success">Pass</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>CSC102</td>
+                        <td>Database Systems</td>
+                        <td>72</td>
+                        <td>A</td>
+                        <td><span class="badge bg-success">Pass</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>MAT101</td>
+                        <td>Calculus</td>
+                        <td>65</td>
+                        <td>B</td>
+                        <td><span class="badge bg-success">Pass</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>CSC103</td>
+                        <td>Computer Applications</td>
+                        <td>81</td>
+                        <td>A</td>
+                        <td><span class="badge bg-success">Pass</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>STA101</td>
+                        <td>Statistics</td>
+                        <td>58</td>
+                        <td>C</td>
+                        <td><span class="badge bg-success">Pass</span></td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <!-- Academic Summary -->
+    <div class="row g-3 mb-4">
+
+        <div class="col-md-4">
+            <div class="results-card summary-card">
+                <h6>Total Units</h6>
+                <h3>5</h3>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="results-card summary-card">
+                <h6>Average Marks</h6>
+                <h3>70.8%</h3>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="results-card summary-card">
+                <h6>Overall Status</h6>
+                <h3 class="text-success">PASS</h3>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="text-center">
+        <a href="profile.html" class="btn btn-success">
+            Back to Student Profile
+        </a>
+
+        <button onclick="window.print()" class="btn btn-primary">
+            Print Results
+        </button>
+    </div>
+
+</div>
+
+<footer class="text-center">
+
+    <h5>
+        🎓 Student Management System
+    </h5>
+
+    <p>
+        Making student information management easier and more efficient.
+    </p>
+
+    <hr class="bg-white">
+
+    <p>
+        &copy; 2026 Student Management System.
+        All rights reserved.
+    </p>
+
+</footer>
+
+
+
+</body>
+</html>

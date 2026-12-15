@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACT US</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <!-- link javascript  -->
+    <script src="js/bootstrap.js"></script>
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+        .navbar {
+            background-color: #14532d;
+        }
+        
+        .navbar-brand {
+    font-size: 25px;
+    font-weight: bold;
+    color: #ffc107 ;
+}
+
+.nav-link {
+    color: blueviolet ;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #ffc107 ;
+    background: #17477e;
+    border-radius: 5px;
+}
+
+        body{font-family: Georgia, 'Times New Roman', Times, serif;background-color: f4f4f4;text-align: center; border-radius: 1px;}
+        p{color: #555;}
+         footer p {
+            color: white;
+            margin-bottom: 5px;
+        }
+              form {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 35px;
+    background: burlywood;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+}
+
+/* Form labels */
+label {
+    font-weight: bold;
+    color: #082b5c;
+    margin-bottom: 8px;
+}
+
+/* Input fields */
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ced4da;
+    border-radius: 7px;
+    box-sizing: border-box;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* Input focus effect */
+input:focus, select:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 7px rgba(13,110,253,0.3);
+}
+
+/* Submit button */
+button[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    background: #082b5c;
+    color: blue;
+    border: none;
+    border-radius: 7px;
+    font-size: 17px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button[type="submit"]:hover {
+    background: #ffc107;
+    color: #082b5c;
+    cursor: pointer;
+    transform: translateY(-2px);
+}            
+    </style>
+</head>
+<body>
+ <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+
+    <div class="container-fluid">
+
+        <!-- Logo -->
+        <a class="navbar-brand" href="home.html">
+            🎓 Student Management System.
+        </a>
+
+        <!-- Mobile Toggle Button -->
+        <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navigation Links -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="home.html">
+                        <i class="bi bi-house"></i> Home
+                    </a>
+                </li>
+                 <li class="nav-item">
+                    <a class="nav-link" href="registration.html">
+                        <i class="bi bi-book-half"></i> Register
+                    </a>
+                </li><li class="nav-item">
+                    <a class="nav-link" href="signin.html">
+                        <i class="bi bi-check-circle"></i> Signin
+                    </a>
+                </li>
+               
+
+                <li class="nav-item">
+                    <a class="nav-link" href="profile.html">
+                        <i class="bi bi-person"></i> Profile
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="units.html">
+                        <i class="bi bi-book"></i> Units
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="record.html">
+                        <i class="bi bi-clipboard-data"></i> Records
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="results.html">
+                        <i class="bi bi-mortarboard"></i> Results
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="fess.html">
+                        <i class="bi bi-wallet"></i> Fees
+                    </a>
+                </li>
+
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">
+                        <i class="bi bi-telephone"></i> Contact Us
+                    </a>
+                </li>
+
+                
+
+                    </ul>
+
+        </div>
+    </div>
+</nav>
+
+    <main>
+        <h1>STUDENT MANAGEMENT SYSTEM</h1>
+           
+    <section>
+    <h2>contact information</h2>
+    <p><b>Email:</b>studentmanagement@gmail.com</p>
+    <p><b>phone:</b>0701758962</p>
+    <p><b>address:</b>Kenya</p>
+</section>
+<section>
+    <h2>send us message</h2>
+    <form>
+        <label>full name:</label><br>
+        <input type="text" name="full name"placeholder="Enter your name"requred>
+        <br><br>
+        <lable>Email address</lable><br>
+        <input type="email" requred placeholder="Enter your Email">
+        <br><br>
+        <lable>subject</lable><br>
+        <input type="text"name="subject" placeholder="subject"><br><br>
+    <label>your message:</label><br>
+    <textarea  class="" placeholder="Type your message" ></textarea>
+        <br><br>
+        <button>send message</button>
+        
+    </form><br><br>
+</section>
+
+   <footer class="text-center">
+
+    <h5>
+        🎓 Student Management System
+    </h5>
+
+    <p>
+        Making student information management easier and more efficient.
+    </p>
+
+    <hr class="bg-white">
+
+    <p>
+        &copy; 2026 Student Management System.
+        All rights reserved.
+    </p>
+
+</footer>
+
+    </main>
+</body>
+</html>
